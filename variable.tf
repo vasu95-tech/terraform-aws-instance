@@ -1,0 +1,18 @@
+variable "ami_id" {
+  type = string
+}
+
+variable "instance_type" {
+    type = string
+  default = "t3.micro"
+}
+
+variable "sg_ids" {
+  type = list
+}
+
+variable "tags" {
+    type = map
+  default = {}
+
+}
